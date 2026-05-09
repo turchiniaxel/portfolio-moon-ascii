@@ -35,68 +35,6 @@ export default function Hero() {
           overflow: 'hidden',
         }}
       >
-        {/* Navigation */}
-        <nav
-          style={{
-            position: 'fixed',
-            top: 0,
-            left: 0,
-            width: '40%',
-            minWidth: '320px',
-            zIndex: 50,
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            padding: '24px 40px',
-            background: 'transparent',
-            fontFamily: "'IBM Plex Mono', monospace",
-            boxSizing: 'border-box',
-          }}
-        >
-          <span
-            style={{
-              fontSize: '18px',
-              fontWeight: 400,
-              color: '#fff',
-              textTransform: 'uppercase',
-              letterSpacing: '0.05em',
-            }}
-          >
-            {navigationConfig.brandName}
-          </span>
-          <div style={{ display: 'flex', gap: '32px' }}>
-            {navigationConfig.links.map((item, index) => (
-              <div key={`${item.label}-${item.href}`} style={{ display: 'flex', alignItems: 'center', gap: '32px' }}>
-                <a
-                  href={item.href}
-                  style={{
-                    fontSize: '12px',
-                    fontWeight: 400,
-                    color: '#fff',
-                    textTransform: 'uppercase',
-                    textDecoration: 'none',
-                    letterSpacing: '0.08em',
-                    borderBottom: '1px solid transparent',
-                    transition: 'border-color 0.2s',
-                    paddingBottom: '2px',
-                  }}
-                  onMouseEnter={(e) => {
-                    (e.target as HTMLElement).style.borderBottomColor = '#fff';
-                  }}
-                  onMouseLeave={(e) => {
-                    (e.target as HTMLElement).style.borderBottomColor = 'transparent';
-                  }}
-                >
-                  {item.label}
-                </a>
-                {index < navigationConfig.links.length - 1 && (
-                  <span style={{ color: 'rgba(255,255,255,0.3)', fontSize: '12px' }}>·</span>
-                )}
-              </div>
-            ))}
-          </div>
-        </nav>
-
         {/* Hero Title */}
         <div
           style={{

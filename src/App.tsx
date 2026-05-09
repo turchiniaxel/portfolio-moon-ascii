@@ -8,6 +8,7 @@ import Contact from './sections/Contact';
 import Archives from './sections/Archives';
 import Footer from './sections/Footer';
 import FacilityDetail from './pages/FacilityDetail';
+import Navbar from './components/Navbar';
 
 function Home() {
   const { hash } = useLocation();
@@ -18,12 +19,13 @@ function Home() {
     const el = document.getElementById(id);
     if (!el) return;
     requestAnimationFrame(() => {
-      el.scrollIntoView({ behavior: 'auto', block: 'start' });
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   }, [hash]);
 
   return (
     <>
+      <Navbar />
       <main>
         <Hero />
         <Manifesto />
