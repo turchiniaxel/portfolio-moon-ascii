@@ -45,21 +45,29 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+
+  #facilities {
+    scroll-margin-top: 64px;
+  }
 }
 
 @keyframes blur-text {
   0% {
     filter: blur(0px);
   }
+
   100% {
     filter: blur(4px);
   }
 }
 
 @keyframes pulse {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 1;
   }
+
   50% {
     opacity: 0.3;
   }
@@ -69,11 +77,13 @@
   .facilities-grid {
     grid-template-columns: 1fr !important;
   }
-  .facilities-grid > div {
+
+  .facilities-grid>div {
     border-right: none !important;
     border-bottom: 1px solid #000;
   }
-  .facilities-grid > div:last-child {
+
+  .facilities-grid>div:last-child {
     border-bottom: none;
   }
 }

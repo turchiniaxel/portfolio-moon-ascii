@@ -22,17 +22,20 @@ export default function Navbar() {
         boxSizing: 'border-box',
       }}
     >
-      <span
+      <Link
+        to="/"
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         style={{
           fontSize: '18px',
           fontWeight: 400,
           color: '#fff',
           textTransform: 'uppercase',
           letterSpacing: '0.05em',
+          textDecoration: 'none',
         }}
       >
         {navigationConfig.brandName}
-      </span>
+      </Link>
       <div style={{ display: 'flex', gap: '32px' }}>
         {navigationConfig.links.map((item, index) => (
           <div key={`${item.label}-${item.href}`} style={{ display: 'flex', alignItems: 'center', gap: '32px' }}>
