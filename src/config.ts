@@ -54,14 +54,16 @@ export interface FacilitiesConfig {
   items: FacilityItem[]
 }
 
-export interface ObservationConfig {
+export interface ContactLink {
+  label: string
+  value: string
+  href: string
+}
+
+export interface ContactConfig {
   sectionLabel: string
-  videoPath: string
   statusText: string
-  latLabel: string
-  lonLabel: string
-  initialLat: number
-  initialLon: number
+  links: ContactLink[]
 }
 
 export interface ArchiveItem {
@@ -92,7 +94,7 @@ export const navigationConfig: NavigationConfig = {
   links: [
     { label: "EXPÉRIENCES", href: "#facilities" },
     { label: "RÉALISATIONS", href: "#archives" },
-    { label: "CONTACT", href: "#observation" },
+    { label: "CONTACT", href: "#contact" },
   ],
 }
 
@@ -230,14 +232,14 @@ export const facilitiesConfig: FacilitiesConfig = {
   ],
 }
 
-export const observationConfig: ObservationConfig = {
-  sectionLabel: "TÉLÉMÉTRIE EN DIRECT",
-  videoPath: "",
-  statusText: "SYSTÈMES ACTIFS",
-  latLabel: "LAT",
-  lonLabel: "LON",
-  initialLat: 48.8566,
-  initialLon: 2.3522,
+export const contactConfig: ContactConfig = {
+  sectionLabel: "TERMINAL DE COMMUNICATION",
+  statusText: "DISPONIBLE POUR MISSIONS",
+  links: [
+    { label: "EMAIL", value: "axel.turchini@example.com", href: "mailto:axel.turchini@example.com" },
+    { label: "GITHUB", value: "github.com/turchiniaxel", href: "https://github.com/turchiniaxel" },
+    { label: "LINKEDIN", value: "linkedin.com/in/axelturchini", href: "https://linkedin.com/in/axelturchini" }
+  ]
 }
 
 export const archivesConfig: ArchivesConfig = {

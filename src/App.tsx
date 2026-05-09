@@ -4,7 +4,7 @@ import { siteConfig } from './config';
 import Hero from './sections/Hero';
 import Manifesto from './sections/Manifesto';
 import Facilities from './sections/Facilities';
-import Observation from './sections/Observation';
+import Contact from './sections/Contact';
 import Archives from './sections/Archives';
 import Footer from './sections/Footer';
 import FacilityDetail from './pages/FacilityDetail';
@@ -28,8 +28,8 @@ function Home() {
         <Hero />
         <Manifesto />
         <Facilities />
-        <Observation />
         <Archives />
+        <Contact />
       </main>
       <Footer />
     </>
